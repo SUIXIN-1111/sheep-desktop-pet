@@ -1,2 +1,50 @@
-# sheep-desktop-pet
-Mianmian — a Year-of-the-Sheep desktop pet for Windows. A cozy hand-knitted sheep companion built with PySide6, featuring smooth animation, live weather, AI chat, voice, an island-style dashboard, and customizable roles.
+# 绵羊桌宠 (Mianyang Pet) · Windows AI 桌面陪伴助手
+
+![Windows](https://img.shields.io/badge/OS-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)
+![Version](https://img.shields.io/badge/Release-v1.5.8-2EA44F?style=flat-square)
+![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.21.1-F39C12?style=flat-square)
+![Art License](https://img.shields.io/badge/Art%20%26%20IP-CC%20BY--NC--ND%204.0-E05D44?style=flat-square)
+
+软乎乎的小绵羊 **「绵绵」** 常驻你的 Windows 桌面：会呼吸、有站立与坐姿自然过渡、有情绪微粒子与日常待办捧场；同时内置顶置 **灵动岛效率中枢**、原生 **F1 截图 / F3 桌面贴图** 与可控预算的 **AI 对话陪伴**。
+
+---
+
+## 一键下载与使用（免安装绿色版）
+
+1. 前往右侧 **[Releases 最新发行版页面](https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest)**，下载 **`MianyangPet_v1.5.8_Portable.zip`**；
+2. 解压到电脑任意普通文件夹（解压后即为中文 `绵羊桌宠` 文件夹，无需安装 Python 或任何运行库）；
+3. 打开文件夹双击 **`绵羊桌宠.exe`** 即可启动！
+
+> **Windows 首次运行提示**：个人独立免费软件未购买商业 EV 代码签名证书，首次双击若弹出蓝框“Windows 已保护你的电脑”，点击 **「更多信息」→「仍要运行」** 即可正常打开。所有运行数据 100% 仅保存在桌宠自身的 `data/` 文件夹内，绝不向 C 盘系统目录写入垃圾或上传隐私。
+
+---
+
+## 双通道自动更新推送（动画热更 × 软件升级）
+
+安装一次后，后续更新无需重新下载整包：
+
+- **通道一 · 桌宠动画免重启热更**：作者发布新动作包后，绵绵会自动收到气泡提醒；点击「控制面板 → 检查更新 → 一键热更新动画动作包」，几秒内即可装入新动作并**当场生效，无需重启桌宠**。
+- **通道二 · 软件功能无缝升级**：有新功能版本发布时，仅下载约 49MB 的新版主程序并自动重启替换，**你原有的聊天记忆、待办日历、API Key 与全部动画角色 100% 原样保留**。
+
+---
+
+## 核心功能亮点
+
+- **鲜活小绵羊陪伴 + 伴生小雪团**：支持站姿/坐姿双向过渡、四区触碰热点与 3 连击害羞彩蛋、6 类情绪微粒子浮层、5 套暖系情绪气泡皮肤，并支持通过「角色与动画」导入 `.petrole` / `.petclip` 自定义角色与动作包。
+- **顶置灵动岛效率中枢**：集成待办日历与每日笔记、静默番茄钟专注陪伴、实况天气、剪贴板历史（自动过滤密钥串）、文件中转站与快捷启动。
+- **原生 F1 截图标注 & F3 桌面贴图**：智能窗口区域识别、像素放大镜取色、5 类标注与马赛克、剪贴板文字转桌面卡片，可与灵动岛文件中转站双向拖拽联动。
+- **免费 × 付费 API 混合路由与预算硬熔断**：支持多免费模型轮询池、复杂任务自动升档、每日预算硬熔断（默认 `¥1.0 / 天`），后台记忆整理与日常润色 100% 锁定免费池。
+
+---
+
+## 常见问题与反馈
+
+- 常用操作说明见 [docs/guides/README.md](docs/guides/README.md) 与 [坚果云同步与天气指南](docs/guides/坚果云同步与天气.md)。
+- 遇到 Bug 或有新动作/新功能建议，欢迎在本仓库 **[Issues](../../issues)** 提交反馈（提交截图或日志前请注意遮挡个人 API Key）。
+
+---
+
+## 版权与使用声明
+
+- 本软件面向个人用户**免费提供下载与桌面体验**。
+- **原创美术与角色 IP 严正声明**：「绵绵（Mianmian）」「小雪团（Snowball）」的角色名称、形象设定、图标、静态立绘及随包/热更分发的全部动画序列帧均受 **CC BY-NC-ND 4.0（署名-非商业性使用-禁止演绎）** 严格保护，严禁任何形式的商业售卖、付费捆绑、上架第三方应用商店、拆包提取、AI 训练喂图或二创改作分发。详见 [NOTICE.md](NOTICE.md)。
