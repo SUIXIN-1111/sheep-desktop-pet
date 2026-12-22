@@ -2,7 +2,7 @@
 
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)
 ![Version](https://img.shields.io/badge/Release-v1.5.8-2EA44F?style=flat-square)
-![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.22.1-F39C12?style=flat-square)
+![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.22.2-F39C12?style=flat-square)
 ![Art License](https://img.shields.io/badge/Art%20%26%20IP-CC%20BY--NC--SA%204.0-E05D44?style=flat-square)
 
 软乎乎的小绵羊 **「绵绵」** 常驻你的 Windows 桌面：会呼吸、有站立与坐姿自然过渡、有情绪微粒子与日常待办捧场；同时内置顶置 **灵动岛效率中枢**、原生 **F1 截图 / F3 桌面贴图** 与可控预算的 **AI 对话陪伴**。

@@ -2,30 +2,30 @@
   "schema": 2,
   "product": "绵羊桌宠",
   "github_repo": "SUIXIN-1111/sheep-desktop-pet",
-  "published_at": "2026-12-22 00:43:38",
+  "published_at": "2026-12-22 11:07:40",
   "version": "1.5.8",
   "mandatory": false,
-  "notes": "v1.5.8 稳定版：集成绵绵桌面陪伴、伴生小雪团红帽/雪地双皮肤切换、动画二级分类胶囊筛选与两栏缩略图绑定、关于软件作者页（SUIXIN / CC BY-NC-SA 4.0）、顶置灵动岛、F1/F3 截图贴图与双通道自动更新。",
+  "notes": "v1.5.8 稳定轻量版：全套动画升级为真彩高清 WebP 瘦身（体积直降近 80%），集成绵绵桌面陪伴、小雪团红帽/雪地双皮肤切换、动画二级分类胶囊筛选与两栏缩略图绑定、关于软件作者页（SUIXIN / CC BY-NC-SA 4.0）、灵动岛、F1/F3 截图贴图与双通道自动更新。",
   "exe": {
     "version": "1.5.8",
     "file": "MianyangPet.exe",
     "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet.exe",
-    "size": 50780975,
-    "sha256": "1630845d10037e2c87a2d8f235c077ce93f8eb33306ab8055d1f85984d06a000"
+    "size": 50781861,
+    "sha256": "5138270d1c4ae60914fb6bac72d97c725ad14ef559aa40e333e9c110033da181"
   },
   "anim": {
-    "version": "2026.12.22.1",
-    "file": "anim_patch_2026.12.22.1.zip",
-    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.22.1.zip",
-    "size": 259088987,
-    "sha256": "6078d68f442c8c11bd87272c1e112de2e9b1523cb55267adad58caabad03b30a",
+    "version": "2026.12.22.2",
+    "file": "anim_patch_2026.12.22.2.zip",
+    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.22.2.zip",
+    "size": 41979174,
+    "sha256": "a7e86a79a6067c30f6d0c11e1e385b90fa79e5105b847737d8140b55bbf6397f",
     "clip_count": 16,
-    "notes": "v1.5.8 稳定版：集成绵绵桌面陪伴、伴生小雪团红帽/雪地双皮肤切换、动画二级分类胶囊筛选与两栏缩略图绑定、关于软件作者页（SUIXIN / CC BY-NC-SA 4.0）、顶置灵动岛、F1/F3 截图贴图与双通道自动更新。"
+    "notes": "v1.5.8 稳定轻量版：全套动画升级为真彩高清 WebP 瘦身（体积直降近 80%），集成绵绵桌面陪伴、小雪团红帽/雪地双皮肤切换、动画二级分类胶囊筛选与两栏缩略图绑定、关于软件作者页（SUIXIN / CC BY-NC-SA 4.0）、灵动岛、F1/F3 截图贴图与双通道自动更新。"
   },
   "full_zip": {
     "file": "MianyangPet_v1.5.8_Portable.zip",
     "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.5.8_Portable.zip",
-    "size": 314742839,
-    "sha256": "c87aa1c92c28ef6bef799b709c43304e5034a261f681c8fff6214e7de39520e4"
+    "size": 97633391,
+    "sha256": "2acc00bbae0ff1b3119aaa91eefecec76698154ce8a74b369f031a9de6b2a3c4"
   }
 }
