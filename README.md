@@ -1,8 +1,8 @@
 # 绵羊桌宠 (Mianyang Pet) · Windows AI 桌面陪伴助手
 
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)
-![Version](https://img.shields.io/badge/Release-v1.5.8-2EA44F?style=flat-square)
-![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.22.2-F39C12?style=flat-square)
+![Version](https://img.shields.io/badge/Release-v1.5.9-2EA44F?style=flat-square)
+![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.23.1-F39C12?style=flat-square)
 ![Art License](https://img.shields.io/badge/Art%20%26%20IP-CC%20BY--NC--SA%204.0-E05D44?style=flat-square)
 
 软乎乎的小绵羊 **「绵绵」** 常驻你的 Windows 桌面：会呼吸、有站立与坐姿自然过渡、有情绪微粒子与日常待办捧场；同时内置顶置 **灵动岛效率中枢**、原生 **F1 截图 / F3 桌面贴图** 与可控预算的 **AI 对话陪伴**。
@@ -11,7 +11,7 @@
 
 ## 一键下载与使用（免安装绿色版）
 
-1. 前往右侧 **[Releases 最新发行版页面](https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest)**，下载 **`MianyangPet_v1.5.8_Portable.zip`**；
+1. 前往右侧 **[Releases 最新发行版页面](https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest)**，下载 **`MianyangPet_v1.5.9_Portable.zip`**；
 2. 解压到电脑任意普通文件夹（解压后即为中文 `绵羊桌宠` 文件夹，无需安装 Python 或任何运行库）；
 3. 打开文件夹双击 **`绵羊桌宠.exe`** 即可启动！
 
@@ -30,7 +30,8 @@
 
 ## 核心功能亮点
 
-- **鲜活小绵羊陪伴 + 伴生小雪团双皮肤**：支持站姿/坐姿双向过渡、四区触碰热点与 3 连击害羞彩蛋、6 类情绪微粒子浮层、5 套暖系情绪气泡皮肤；伴生「小雪团」支持 **红帽版 / 雪地版双皮肤一键切换**，支持导入 `.petrole` / `.petclip` 自定义角色与动作包。
+- **鲜活小绵羊陪伴 + 多角色同屏 + 伴生无级缩放**：支持站姿/坐姿双向过渡、四区触碰热点与 3 连击害羞彩蛋、6 类情绪微粒子浮层、5 套暖系情绪气泡皮肤；支持 **多桌宠 / 自定义 `.petrole` 角色同屏陪伴**（最多 +3 只伙伴同屏互动与原位主副接棒）；伴生「小雪团」（红帽/雪地双皮肤）与「圣诞树」支持专属体型档位及 **`Ctrl+滚轮` `36~420px` 无级自由缩放**。
+- **AI 聊天「归档资料库」与可选加密云同步**：内置 **`✂ 换个话题` 上下文分割线**（不换窗开启干净新上下文）、**一键按主题/时间智能归档**（整理完自动收入独立「归档资料」并保留真实聊天日期时间，主聊天框自动清空换新，支持预览与一键撤销）、侧栏全文搜索与首屏 50 条秒开分页；支持可选 **坚果云个人分仓 E2EE 加密同步**（家庭多身份物理隔离，双机同时聊自动消息级去重合并）。
 - **高效动画管理与快捷绑定**：动画管理支持 **二级子分类胶囊筛选**（吃 / 喝 / 玩 / 学习 / 运动）与左栏参数快捷修改分类，搭配 **两栏缩略图即点即存绑定**（跨角色绑定严格隔离）。
 - **顶置灵动岛效率中枢**：集成待办日历与每日笔记、静默番茄钟专注陪伴、实况天气、剪贴板历史（自动过滤密钥串）、文件中转站与快捷启动。
 - **原生 F1 截图标注 & F3 桌面贴图**：智能窗口区域识别、像素放大镜取色、5 类标注与马赛克、剪贴板文字转桌面卡片，可与灵动岛文件中转站双向拖拽联动。
