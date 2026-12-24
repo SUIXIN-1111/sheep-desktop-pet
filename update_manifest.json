@@ -2,16 +2,20 @@
   "schema": 2,
   "product": "绵羊桌宠",
   "github_repo": "SUIXIN-1111/sheep-desktop-pet",
-  "published_at": "2026-12-23 18:17:03",
-  "version": "1.5.9",
+  "published_at": "2026-12-23 21:34:06",
+  "version": "1.6.0",
   "mandatory": false,
-  "notes": "v1.5.9 功能与体验升级：① 新增多桌宠/自定义 .petrole 角色同屏陪伴（最多+3只伙伴同屏互动与原位主副接棒）；② AI 聊天新增「归档资料」独立资料库与一键按主题/时间归档（保留真实聊天日期时间、整理完自动清空当前窗、支持一键撤销）、✂ 换话题分割线、全文检索与首屏50条秒开分页；③ 新增聊天记录可选坚果云个人加密分仓同步（家庭多身份隔离、双机消息级去重合并）；④ 伴生圣诞树与小雪团支持专属体型档位与 Ctrl+滚轮 36~420px 无级自由缩放。",
+  "notes": "v1.6.0 更新与国内下载全面提速：① 新增独立 ID 云端动画库（按套精准增量同步，单套仅 0.1~3MB，免重启即刻学会）；② 新增无感自动更新开关（新动画后台全自动装入、软件新版后台静默断点预下载，就绪后 1 秒切换或退出自动换新）；③ 接入阿里云魔搭国内免登录高速直链源 + 多源并发测速竞速 + 4 线程分块与断点续传；④ 1 小时静默轮询与托盘/面板新版提醒。",
   "exe": {
-    "version": "1.5.9",
+    "version": "1.6.0",
     "file": "MianyangPet.exe",
     "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet.exe",
-    "size": 51002933,
-    "sha256": "754982d47f3d6888bc9ef4ade319dca2fd095583f2e726405c1e5dec9ae97520"
+    "urls": [
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet.exe",
+      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet.exe"
+    ],
+    "size": 51037367,
+    "sha256": "e4cd483660224b577a83334d2caa2048e5c14cc338d3e09362e366a3ff6dc99e"
   },
   "anim": {
     "version": "2026.12.23.1",
@@ -20,12 +24,32 @@
     "size": 41979252,
     "sha256": "601afa56e33499ef497bd19b0acf30b0f9d420950af89c5ca6ce6a58f4cb0d32",
     "clip_count": 16,
-    "notes": "v1.5.9 功能与体验升级：① 新增多桌宠/自定义 .petrole 角色同屏陪伴（最多+3只伙伴同屏互动与原位主副接棒）；② AI 聊天新增「归档资料」独立资料库与一键按主题/时间归档（保留真实聊天日期时间、整理完自动清空当前窗、支持一键撤销）、✂ 换话题分割线、全文检索与首屏50条秒开分页；③ 新增聊天记录可选坚果云个人加密分仓同步（家庭多身份隔离、双机消息级去重合并）；④ 伴生圣诞树与小雪团支持专属体型档位与 Ctrl+滚轮 36~420px 无级自由缩放。"
+    "notes": "v1.5.9 功能与体验升级：① 新增多桌宠/自定义 .petrole 角色同屏陪伴（最多+3只伙伴同屏互动与原位主副接棒）；② AI 聊天新增「归档资料」独立资料库与一键按主题/时间归档（保留真实聊天日期时间、整理完自动清空当前窗、支持一键撤销）、✂ 换话题分割线、全文检索与首屏50条秒开分页；③ 新增聊天记录可选坚果云个人加密分仓同步（家庭多身份隔离、双机消息级去重合并）；④ 伴生圣诞树与小雪团支持专属体型档位与 Ctrl+滚轮 36~420px 无级自由缩放。",
+    "urls": [
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/anim_patch_2026.12.23.1.zip",
+      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.23.1.zip"
+    ]
   },
   "full_zip": {
-    "file": "MianyangPet_v1.5.9_Portable.zip",
-    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.5.9_Portable.zip",
-    "size": 97855938,
-    "sha256": "15a808c667220f8642485df8f69affb5fe95a177d629be95912187501423fe0f"
-  }
+    "file": "MianyangPet_v1.6.0_Portable.zip",
+    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.0_Portable.zip",
+    "urls": [
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet_v1.6.0_Portable.zip",
+      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.0_Portable.zip"
+    ],
+    "size": 97892515,
+    "sha256": "aaa105f11c2a92ee6120e719f7424e1646ab0ff47f518dedb59ef670d99ab972"
+  },
+  "anim_library": {
+    "github_repo": "SUIXIN-1111/sheep-pet-anims",
+    "library_version": "2026.12.23.1",
+    "library_content_sha256": "30a3a7f62ea98b0ae98fd29cd168e76d9c05c02405794cbb20502ca32bceec18",
+    "total_count": 19,
+    "index_url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/anim_index.json",
+    "index_urls": [
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/anim_index.json",
+      "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/anim_index.json"
+    ]
+  },
+  "anim_content_sha256": "30a3a7f62ea98b0ae98fd29cd168e76d9c05c02405794cbb20502ca32bceec18"
 }

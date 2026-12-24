@@ -1,7 +1,7 @@
 # 绵羊桌宠 (Mianyang Pet) · Windows AI 桌面陪伴助手
 
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)
-![Version](https://img.shields.io/badge/Release-v1.5.9-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Release-v1.6.0-2EA44F?style=flat-square)
 ![AnimPack](https://img.shields.io/badge/Anim%20Pack-2026.12.23.1-F39C12?style=flat-square)
 ![Art License](https://img.shields.io/badge/Art%20%26%20IP-CC%20BY--NC--SA%204.0-E05D44?style=flat-square)
 
@@ -11,7 +11,9 @@
 
 ## 一键下载与使用（免安装绿色版）
 
-1. 前往右侧 **[Releases 最新发行版页面](https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest)**，下载 **`MianyangPet_v1.5.9_Portable.zip`**；
+1. 选择任意一条通道下载免安装绿色完整包 **`MianyangPet_v1.6.0_Portable.zip`**：
+   - **🚀 国内高速直链一键下载（阿里云魔搭节点 · 免登录秒下）**：[点击直达下载 MianyangPet_v1.6.0_Portable.zip](https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet_v1.6.0_Portable.zip)
+   - **🌍 GitHub 官方 Releases 下载**：前往右侧 **[Releases 最新发行版页面](https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest)** 下载 `MianyangPet_v1.6.0_Portable.zip`
 2. 解压到电脑任意普通文件夹（解压后即为中文 `绵羊桌宠` 文件夹，无需安装 Python 或任何运行库）；
 3. 打开文件夹双击 **`绵羊桌宠.exe`** 即可启动！
 
@@ -19,12 +21,12 @@
 
 ---
 
-## 双通道自动更新推送（动画热更 × 软件升级）
+## 自动更新（独立 ID 云端动画库 × 软件后台静默无感升级）
 
-安装一次后，后续更新无需重新下载整包：
+安装一次后，后续更新无需重新下载整包：已全面支持 **「独立 ID 云端动画库按套免重启自动同步 & 软件后台静默无感升级」**（独立云端动画库：`SUIXIN-1111/sheep-pet-anims`，当前库版本 `2026.12.23.1`）：
 
-- **通道一 · 桌宠动画免重启热更**：作者发布新动作包后，绵绵会自动收到气泡提醒；点击「控制面板 → 检查更新 → 一键热更新动画动作包」，几秒内即可装入新动作并**当场生效，无需重启桌宠**。
-- **通道二 · 软件功能无缝升级**：有新功能版本发布时，仅下载约 49MB 的新版主程序并自动重启替换，**你原有的聊天记忆、待办日历、API Key 与全部动画角色 100% 原样保留**。
+- **通道一 · 独立 ID 云端动画库按套免重启自动同步**：每套动作拥有独立稳定 ID 与内容哈希指纹；随包预置完整台账（0 重复下载），后续作者新增或微调任一动作时，仅拉取变更的那几套轻量动作包并在**当场热重载生效，无需重启桌宠**。
+- **通道二 · 软件后台静默无感升级**：有新功能版本发布时，优先通过国内高速节点拉取约 49MB 的新版主程序并安全校验升级，**你原有的聊天记忆、待办日历、API Key 与全部动画角色 100% 原样保留**。
 
 ---
 
