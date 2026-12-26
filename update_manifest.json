@@ -2,54 +2,54 @@
   "schema": 2,
   "product": "绵羊桌宠",
   "github_repo": "SUIXIN-1111/sheep-desktop-pet",
-  "published_at": "2026-12-23 21:34:06",
-  "version": "1.6.0",
+  "published_at": "2026-12-26 11:11:15",
+  "version": "1.6.1",
   "mandatory": false,
-  "notes": "v1.6.0 更新与国内下载全面提速：① 新增独立 ID 云端动画库（按套精准增量同步，单套仅 0.1~3MB，免重启即刻学会）；② 新增无感自动更新开关（新动画后台全自动装入、软件新版后台静默断点预下载，就绪后 1 秒切换或退出自动换新）；③ 接入阿里云魔搭国内免登录高速直链源 + 多源并发测速竞速 + 4 线程分块与断点续传；④ 1 小时静默轮询与托盘/面板新版提醒。",
+  "notes": "v1.6.1 边缘吸附 2.1 × 轻量化内存瘦身 × 新动作上线：① 新增「边缘吸附 2.1」（按住 Alt 拖窗支持自动磁吸任意窗口顶边、底边内沿或窗口内部任意位置就地趴下，高 DPI 多屏精准跟随）；② 深度内存轻量化瘦身（原生文件索引 0MB 常驻 + 闲置物理页归还 + 动画帧缓存预算收紧，运行态私有内存直降至 ~80MB）；③ 灵动岛 AI 管家升级与自适应高度精修；④ 新增绵绵下边边缘吸附套装与《喝可乐》新动作。",
   "exe": {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "file": "MianyangPet.exe",
     "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet.exe",
     "urls": [
       "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet.exe",
       "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet.exe"
     ],
-    "size": 51037367,
-    "sha256": "e4cd483660224b577a83334d2caa2048e5c14cc338d3e09362e366a3ff6dc99e"
+    "size": 52077253,
+    "sha256": "035aa20472b9717a6dd17719519e15cdd5f2f8777ab39f075ffc3ed88fdd6ca2"
   },
   "anim": {
-    "version": "2026.12.23.1",
-    "file": "anim_patch_2026.12.23.1.zip",
-    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.23.1.zip",
-    "size": 41979252,
-    "sha256": "601afa56e33499ef497bd19b0acf30b0f9d420950af89c5ca6ce6a58f4cb0d32",
-    "clip_count": 16,
-    "notes": "v1.5.9 功能与体验升级：① 新增多桌宠/自定义 .petrole 角色同屏陪伴（最多+3只伙伴同屏互动与原位主副接棒）；② AI 聊天新增「归档资料」独立资料库与一键按主题/时间归档（保留真实聊天日期时间、整理完自动清空当前窗、支持一键撤销）、✂ 换话题分割线、全文检索与首屏50条秒开分页；③ 新增聊天记录可选坚果云个人加密分仓同步（家庭多身份隔离、双机消息级去重合并）；④ 伴生圣诞树与小雪团支持专属体型档位与 Ctrl+滚轮 36~420px 无级自由缩放。",
+    "version": "2026.12.26.1",
+    "file": "anim_patch_2026.12.26.1.zip",
+    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.26.1.zip",
     "urls": [
-      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/anim_patch_2026.12.23.1.zip",
-      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.23.1.zip"
-    ]
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/anim_patch_2026.12.26.1.zip",
+      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/anim_patch_2026.12.26.1.zip"
+    ],
+    "size": 44821847,
+    "sha256": "bb17c5d61c46621755b4a2a9473e16e311e5211eb815c7b5e7370036acc0da52",
+    "clip_count": 20,
+    "notes": "v1.6.1 边缘吸附 2.1 × 轻量化内存瘦身 × 新动作上线：① 新增「边缘吸附 2.1」（按住 Alt 拖窗支持自动磁吸任意窗口顶边、底边内沿或窗口内部任意位置就地趴下，高 DPI 多屏精准跟随）；② 深度内存轻量化瘦身（原生文件索引 0MB 常驻 + 闲置物理页归还 + 动画帧缓存预算收紧，运行态私有内存直降至 ~80MB）；③ 灵动岛 AI 管家升级与自适应高度精修；④ 新增绵绵下边边缘吸附套装与《喝可乐》新动作。"
   },
   "full_zip": {
-    "file": "MianyangPet_v1.6.0_Portable.zip",
-    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.0_Portable.zip",
+    "file": "MianyangPet_v1.6.1_Portable.zip",
+    "url": "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.1_Portable.zip",
     "urls": [
-      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet_v1.6.0_Portable.zip",
-      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.0_Portable.zip"
+      "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=releases/MianyangPet_v1.6.1_Portable.zip",
+      "https://github.com/SUIXIN-1111/sheep-desktop-pet/releases/latest/download/MianyangPet_v1.6.1_Portable.zip"
     ],
-    "size": 97892515,
-    "sha256": "aaa105f11c2a92ee6120e719f7424e1646ab0ff47f518dedb59ef670d99ab972"
+    "size": 101778089,
+    "sha256": "f237fd8ee6296a0ec2e45720f857e1e90418f9fd43ed78eded86220e6ca33d3f"
   },
   "anim_library": {
     "github_repo": "SUIXIN-1111/sheep-pet-anims",
-    "library_version": "2026.12.23.1",
-    "library_content_sha256": "30a3a7f62ea98b0ae98fd29cd168e76d9c05c02405794cbb20502ca32bceec18",
-    "total_count": 19,
+    "library_version": "2026.12.26.1",
+    "library_content_sha256": "5cbaf51c2244e304711185b16ef37ac5612e6c5c4d9c081b3a7ec132421994c5",
+    "total_count": 23,
     "index_url": "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/anim_index.json",
     "index_urls": [
       "https://modelscope.cn/api/v1/datasets/suixin1995/sheep-desktop-pet/repo?Revision=master&FilePath=anims/anim_index.json",
       "https://raw.githubusercontent.com/SUIXIN-1111/sheep-pet-anims/main/anim_index.json"
     ]
   },
-  "anim_content_sha256": "30a3a7f62ea98b0ae98fd29cd168e76d9c05c02405794cbb20502ca32bceec18"
+  "anim_content_sha256": "5cbaf51c2244e304711185b16ef37ac5612e6c5c4d9c081b3a7ec132421994c5"
 }
